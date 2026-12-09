@@ -17,6 +17,10 @@
 - `make format`    auto-fix formatting and safe lint issues
 
 ## How to work
+0. Start every task on a new branch from an up-to-date main:
+   `git switch main && git pull && git switch -c <type>/<short-description>`
+   where type is feat, fix, refactor, test, docs or chore (e.g. `feat/csv-export`).
+   Never commit directly to main.
 1. For anything beyond a trivial change, propose a plan first and wait for approval.
 2. Write or update tests before implementing. Every bug fix gets a regression test.
 3. Run `make check` and fix every failure before declaring the task complete.
@@ -35,3 +39,4 @@
 - Never push, force-push, or rewrite git history.
 - Never disable a lint rule, type check, or test to make `make check` pass.
 - Never delete or skip failing tests without asking.
+- Never commit to, merge into, or rebase main.
